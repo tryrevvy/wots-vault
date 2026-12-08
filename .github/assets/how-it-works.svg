@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-label="How wots-vault works: keys are built on the device, only the root goes on chain, each spend uses the next one-time key">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A8FF55"/></marker></defs>
+<rect width="1000" height="430" rx="18" fill="#070a08"/>
+<text x="32" y="44" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#93A093" letter-spacing="2">ON THE DEVICE</text>
+<text x="968" y="44" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#93A093" letter-spacing="2">ON CHAIN</text>
+<line x1="682" y1="24" x2="682" y2="410" stroke="#2b3a2f" stroke-dasharray="6 6"/>
+<rect x="32" y="70" width="160" height="72" rx="12" fill="#0f1411" stroke="#2b3a2f"/>
+<text x="112.0" y="100" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#ECF1EA">Passphrase</text>
+<text x="112.0" y="124" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#93A093">+ wallet signature</text>
+<line x1="192" y1="106" x2="260" y2="106" stroke="#A8FF55" stroke-width="2" marker-end="url(#a)"/><text x="227.0" y="97.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#A8FF55">argon2id</text>
+<rect x="262" y="70" width="160" height="72" rx="12" fill="#0f1411" stroke="#2b3a2f"/>
+<text x="342.0" y="100" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#ECF1EA">Seed</text>
+<text x="342.0" y="124" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#93A093">HKDF, per vault</text>
+<line x1="422" y1="106" x2="490" y2="106" stroke="#A8FF55" stroke-width="2" marker-end="url(#a)"/><text x="457.0" y="97.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#A8FF55">expand</text>
+<rect x="492" y="70" width="160" height="72" rx="12" fill="#0f1411" stroke="#2b3a2f"/>
+<text x="572.0" y="100" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#ECF1EA">1,024 WOTS keys</text>
+<text x="572.0" y="124" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#93A093">67 chains each</text>
+<line x1="572" y1="142" x2="570" y2="178" stroke="#A8FF55" stroke-width="2" marker-end="url(#a)"/>
+<rect x="492" y="178" width="160" height="72" rx="12" fill="#0f1411" stroke="#2b3a2f"/>
+<text x="572.0" y="208" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#ECF1EA">Merkle root</text>
+<text x="572.0" y="232" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#93A093">depth 10</text>
+<line x1="652" y1="214" x2="710" y2="214" stroke="#A8FF55" stroke-width="2" marker-end="url(#a)"/><text x="682.0" y="205.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#A8FF55">root</text>
+<rect x="712" y="178" width="256" height="72" rx="12" fill="#13200f" stroke="#A8FF55"/>
+<text x="840.0" y="208" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#ECF1EA">WotsVault</text>
+<text x="840.0" y="232" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#93A093">stores root, next key</text>
+<rect x="32" y="300" width="230" height="86" rx="12" fill="#0f1411" stroke="#2b3a2f"/>
+<text x="147.0" y="330" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#ECF1EA">Sign a spend</text>
+<text x="147.0" y="354" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#93A093">call, gas, deadline</text>
+<line x1="262" y1="343" x2="490" y2="343" stroke="#A8FF55" stroke-width="2" marker-end="url(#a)"/><text x="377.0" y="334.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#A8FF55">next unused key</text>
+<rect x="492" y="300" width="160" height="86" rx="12" fill="#0f1411" stroke="#2b3a2f"/>
+<text x="572.0" y="330" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#ECF1EA">Signature</text>
+<text x="572.0" y="354" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#93A093">+ Merkle proof</text>
+<line x1="652" y1="343" x2="710" y2="343" stroke="#A8FF55" stroke-width="2" marker-end="url(#a)"/><text x="682.0" y="334.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#A8FF55">execute</text>
+<rect x="712" y="300" width="256" height="86" rx="12" fill="#13200f" stroke="#A8FF55"/>
+<text x="840.0" y="330" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#ECF1EA">recoverRoot == root ?</text>
+<text x="840.0" y="354" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#93A093">key used once, then burnt</text>
+</svg>
