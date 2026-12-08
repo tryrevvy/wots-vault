@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="wots-vault: hash-based one-time signatures for a vault contract" width="100%">
+  <img src=".github/assets/banner.png" alt="wots-vault: hash-based one-time signatures for a vault contract" width="100%">
 </p>
 
 <p align="center">
@@ -109,6 +109,11 @@ Apache-2.0, see [LICENSE](LICENSE). The vault and launcher contracts are license
 <br>
 
 <p align="center">
-  <a href="https://revvypad.fun"><img src=".github/assets/revvy-mark.svg" alt="Revvy" width="36"></a><br>
+  <a href="https://revvypad.fun">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/revvy-lockup-dark.png">
+      <img src=".github/assets/revvy-lockup-light.png" alt="Revvy" height="40">
+    </picture>
+  </a><br>
   <sub>Built by <a href="https://revvypad.fun">Revvy</a> · <a href="https://x.com/tryrevvy">@tryrevvy</a></sub>
 </p>
