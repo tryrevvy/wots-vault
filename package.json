@@ -1,0 +1,42 @@
+{
+  "name": "wots-vault",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "contracts",
+    "vectors",
+    "SPEC.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "gen:vectors": "tsx scripts/gen-vectors.ts"
+  },
+  "dependencies": {
+    "@noble/curves": "1.9.1",
+    "@noble/hashes": "1.8.0",
+    "@scure/bip39": "1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.4",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "vitest": "5.0.3"
+  },
+  "description": "Winternitz one-time signature keys for a vault contract: reference TypeScript library, Solidity verifier and shared test vectors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tryrevvy/wots-vault"
+  }
+}
